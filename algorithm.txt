@@ -1,0 +1,15 @@
+Algorithm: Student Performance Evaluation
+
+Start
+Initialize total = 0 and N = 10
+For i = 1 to N
+Read student score
+If score < 50 then
+Mark student as Weak
+Else
+Mark student as Strong
+End If
+total = total + score
+End For
+Display total (or average) score
+End
